@@ -195,10 +195,3 @@ If you use this code, please cite both the software (DOI) and the article:
 [Corresponding author name], Valeo, [City, Country]: [corresponding.author@valeo.com]
 
 ---
-
-### Notes for the DOI deposit (remove before publishing)
-
-- Replace every placeholder in square brackets (authors, year, license, contact) and the `XXXXXXX` DOI after Zenodo reserves it. Zenodo offers "Reserve DOI" before publishing.
-- Recommended upload: `smooth_lka_simulation.py`, `README.md`, `LICENSE`, optionally `requirements.txt` and the generated `figures/` folder.
-- Suggested Zenodo metadata: resource type *Software*; keywords *lane keeping assistance, Bézier curve, path planning, ride comfort, ADAS, simulation*; related identifier: *is supplement to* the article DOI once it is available.
-- Obtain Valeo IP and publication approval before making the repository public.
